@@ -1,0 +1,149 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.navbar {
+  background-color: #4047c6;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: #f1c40f !important;
+}
+
+.btn-azul {
+  color: #fff;
+  border-radius: 6px;
+  padding: 8px 16px;
+}
+
+.btn-azul:hover {
+  color: #fff;
+}
+
+.hero {
+  background: url(img/3B.JPG) center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* --- ESTILOS DA NOVA SEÇÃO DIAGONAL --- */
+
+.image-container {
+  position: relative;
+  min-height: 450px; /* Garante altura para a imagem */
+}
+
+.diagonal-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* A mágica acontece aqui! */
+  clip-path: polygon(25% 0, 100% 0, 100% 100%, 0% 100%);
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.diagonal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.text-content {
+  padding-right: 40px;
+}
+
+/* --- FIM DOS ESTILOS DA NOVA SEÇÃO --- */
+
+
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-title{
+    text-decoration: none;
+}
+
+
+.title{
+   color:#4047c6;
+}
+
+footer {
+  background-color: #4047c6;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.logo {
+    width: 5rem;
+    padding: 10px;
+}
+
+.curso-section {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+  overflow: hidden;
+  padding: 20px;
+  border: #4047c6 solid 3px;
+}
+
+.curso-section img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.curso-section h2 {
+  color: #4047c6;
+  margin-bottom: 10px;
+}
+
+.curso-section p {
+  color: #333;
+}
+
+/* Estilos para telas menores (Responsivo) */
+@media (max-width: 767px) {
+  .text-content {
+      padding-right: 15px;
+      text-align: center;
+      margin-bottom: 30px;
+  }
+  
+  .diagonal-image {
+    /* Remove a diagonal em telas pequenas para melhor visualização */
+    clip-path: none; 
+    position: relative;
+    border-radius: 12px;
+  }
+
+  .image-container {
+      min-height: 300px;
+  }
+}
